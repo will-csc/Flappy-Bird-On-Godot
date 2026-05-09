@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://dajign4721m2o"]
+
+[ext_resource type="Script" uid="uid://daicayp0sln8a" path="res://scripts/spawn_timer.gd" id="1_q8clt"]
+
+[node name="PipeSpawner" type="Node"]
+script = ExtResource("1_q8clt")
+
+[node name="SpawnTimer" type="Timer" parent="."]
+wait_time = 2.0
