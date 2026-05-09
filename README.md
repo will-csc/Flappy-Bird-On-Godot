@@ -3,6 +3,7 @@
 A simple Flappy Bird clone made with Godot 4.5.
 
 ## Overview
+<img width="275" height="183" alt="image" src="https://github.com/user-attachments/assets/da034bc2-19fd-46d4-b832-83bafe33f160" />
 
 This project recreates the core Flappy Bird gameplay loop:
 
